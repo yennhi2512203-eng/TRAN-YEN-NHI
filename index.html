@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Burger Tower</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">Score: <span id="score">0</span></div>
+            <div id="start-screen" class="screen">
+                <h1>🍔 Super Burger Tower</h1>
+                <p>Nhấp chuột hoặc chạm vào màn hình để thả khối.<br>Mục tiêu: Xếp thức ăn càng cao càng tốt!</p>
+                <button id="start-btn">Chơi Ngay</button>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h1>Game Over</h1>
+                <p>Khối đồ ăn của bạn đã bị lệch và rơi xuống.</p>
+                <button id="restart-btn">Chơi Lại</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
